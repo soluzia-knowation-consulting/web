@@ -23,6 +23,3 @@ main p.hero-lede,.hero-lede{font-size:21px}
 .route-record p{font-size:13px}.main-nav>a:not(.button){font-size:15px}
 .site-footer>p{font-size:14.5px}.footer-links{font-size:14px}.site-footer small{font-size:13px}
 html{scroll-behavior:auto}
-.sz-page{display:none}
-.sz-page:target,.sz-page:has(:target){display:block}
-body:not(:has(.sz-page:target)):not(:has(.sz-page :target)) #p-Main{display:block}
